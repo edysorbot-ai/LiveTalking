@@ -1,0 +1,43 @@
+__pycache__/
+build/
+*.egg-info/
+*.so
+
+tmp*
+trial*/
+
+data_utils/face_tracking/3DMM/*
+data_utils/face_parsing/79999_iter.pth
+
+pretrained
+*.mp4
+*.avi
+*.mov
+*.mkv
+.DS_Store
+workspace/log_ngp.txt
+.idea
+models/*.pth
+models/*.pt
+models/*.onnx
+*.log
+dist
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Avatar large files
+data/avatars/*/full_imgs/
+data/avatars/*/face_imgs/
+results/
+
+# Environment files with secrets
+.env
+.env.local
+
+# Cache
+.cache/
+wav2lip256_avatar1.tar.gz
+*.aac
